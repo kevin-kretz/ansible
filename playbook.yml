@@ -1,0 +1,8 @@
+---
+name: Test playbook
+hosts: localhost
+tasks:
+
+  - name: Test debug
+    debug:
+      msg: "Hello"
